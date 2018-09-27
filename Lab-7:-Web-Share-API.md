@@ -1,4 +1,4 @@
-The [Web Share API](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share) is a relatively new addition to the web platform. It’s a [draft specification](https://wicg.github.io/web-share/) allowing to share objects using a native share dialog. Hence, Chrome for Android is the only browser supporting it.
+The [Web Share API](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share) is a relatively new addition to the web platform. It’s a [draft specification](https://wicg.github.io/web-share/) allowing to share objects using a native share dialog. Hence, Chrome for Android and Safari Technology Preview on macOS are the only browsers supporting it right now.
 But following the principle of progressive enhancements, in this lab we will also enable other browsers and platforms to enable sharing (in an old-school way 😉).
 
 # 1. Switch Branch
