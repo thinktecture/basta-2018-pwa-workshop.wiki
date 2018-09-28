@@ -26,7 +26,7 @@ Which files are created in the `dist` folder? Remember what you see :wink:
 
 # 3. Configure Angular Service Worker
 
-Now, we want to configure our project to use the Angular Service Worker. In order to do so, you’ll first have to install the `@angular/pwa` package. This is _not_ a part of a standard Angular CLI installation.
+Now, we want to configure our project to use the Angular Service Worker. In order to do so, you’ll first have to install the `@angular/pwa` package. This is _not_ a part of a standard Angular CLI installation. You have to do this in your `client` folder.
 
 ```
 $ ng add @angular/pwa
