@@ -33,6 +33,7 @@ This service offers an `available` observable which is triggered whenever thereâ
 The Service Worker is only included in production builds. Please stop the previous test server running inside the `client` directory and run:
 
 ```
+$ npm install
 $ npm run start-prod
 ```
 
