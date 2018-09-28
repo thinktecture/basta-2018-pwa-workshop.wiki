@@ -31,7 +31,7 @@ For sending push notifications, you need a valid pair of keys for the [_Voluntar
 - [ ] Copy the public key and update the `publicKey` property in the client applications's `environment.prod.ts`. You can find the file in the `src/environments` folder.
 - [ ] Update the `apiUrl` found in `environment.prod.ts` to match your public `ngrok` URL for easier testing on desktop and device. It should look something like `https://*.eu.ngrok.io/api/` (mobile usage) or `http://localhost:9090/api/` (for local usage).
 
-Start the prod build of the client application by running `npm run start-prod`.
+Start the API again with `npm start` in the `api` folder. Then start the prod build of the client application by running `npm run start-prod` in the `client` folder.
 
 # 4. Send Push Notifications
 
