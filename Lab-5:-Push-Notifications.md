@@ -8,6 +8,8 @@ Please run the following commands on your command line, e.g. in the root `basta-
 $ git reset --hard
 $ git clean -df
 $ git checkout workshop/lab5
+$ cd client
+$ npm install
 ```
 
 # 2. The SwPush Service
