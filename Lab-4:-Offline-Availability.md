@@ -32,6 +32,7 @@ $ npm start
 Now, the API is listening on port 9090. The client is already set up to use this URL for the development environment. Hence, stop the previous test server and run the following command in the `client` directory:
 
 ```
+$ npm install
 $ npm start
 ```
 
