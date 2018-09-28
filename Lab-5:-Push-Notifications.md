@@ -29,7 +29,7 @@ For sending push notifications, you need a valid pair of keys for the [_Voluntar
 - [ ] Go to `https://web-push-codelab.glitch.me/`
 - [ ] Copy the private and public key and update the properties found in the API `PushController` (`api/src/controllers/push.ts`).
 - [ ] Copy the public key and update the `publicKey` property in the client applications's `environment.prod.ts`. You can find the file in the `src/environments` folder.
-- [ ] Update the `apiUrl` found in `environment.prod.json` to match your public `ngrok` URL for easier testing on desktop and device. It should look something like `https://1234567.eu.ngrok.io/api/`.
+- [ ] Update the `apiUrl` found in `environment.prod.ts` to match your public `ngrok` URL for easier testing on desktop and device. It should look something like `https://*.eu.ngrok.io/api/` (mobile usage) or `http://localhost:9090/api/` (for local usage).
 
 Start the prod build of the client application by running `npm run start-prod`.
 
