@@ -38,6 +38,8 @@ Which files have been added/changed?
 $ git diff -- . ':(exclude)package-lock.json'
 ```
 
+You can exit the diff by pressing colon (`:`), `q`, and `Return`.
+
 # 4. Compare Build Outputs
 
 On your terminal/command line, please execute:
