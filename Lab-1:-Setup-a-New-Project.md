@@ -19,6 +19,7 @@ Progressive Web Apps build on a concept called Service Worker. It’s important 
 
 ```
 $ cd client
+$ npm install
 $ ng build
 ```
 
