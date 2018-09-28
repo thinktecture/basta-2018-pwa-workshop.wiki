@@ -33,6 +33,7 @@ Now you’re ready to go! Let’s test your new Web App Manifest. You can either
 Start the application by running:
 
 ```
+$ npm install
 $ npm run start-prod
 ```
 
